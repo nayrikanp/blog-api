@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/comment",
+    "description": "",
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "your.email@example.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Comment\\": "app",
+            "Modules\\Comment\\Database\\Factories\\": "database/factories/",
+            "Modules\\Comment\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Comment\\Tests\\": "tests/"
+        }
+    }
+}
